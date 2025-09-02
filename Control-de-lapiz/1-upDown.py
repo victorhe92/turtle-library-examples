@@ -1,0 +1,25 @@
+from turtle import *
+
+#Crear cuadrado
+penup()
+forward(100)
+pendown()
+forward(100)
+left(90)
+penup()
+forward(100)
+pendown()
+forward(100)
+left(90)
+penup()
+forward(100)
+pendown()
+forward(100)
+left(90)
+penup()
+forward(100)
+pendown()
+forward(100)
+left(90)
+
+done()
